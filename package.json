@@ -19,6 +19,6 @@
     "@axe-core/playwright": "4.14.1",
     "@lhci/cli": "0.16.1",
     "@playwright/test": "1.65.1",
-    "html-validate": "11.23.0"
+    "html-validate": "11.24.0"
   }
 }
